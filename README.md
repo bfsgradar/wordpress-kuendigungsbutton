@@ -8,7 +8,7 @@ Kostenloses WordPress-Plugin für alle, die Verbrauchern online Abos, Mitgliedsc
 
 ## Einrichten
 
-1. [ZIP herunterladen](https://bfsgradar.de/downloads/bfsg-radar-kuendigungsbutton.zip), in WordPress unter *Plugins → Neues Plugin hinzufügen → Plugin hochladen* installieren und aktivieren.
+1. In WordPress unter *Plugins → Neues Plugin hinzufügen* nach „BFSG-Radar Kündigungsbutton“ suchen, installieren und aktivieren ([Seite im WordPress-Verzeichnis](https://wordpress.org/plugins/bfsg-radar-kuendigungsbutton/), [Live-Vorschau](https://wordpress.org/plugins/bfsg-radar-kuendigungsbutton/?preview=1)).
 2. *Kündigungen → Einstellungen* öffnen und „Kündigungsseite anlegen und verlinken“ wählen.
 3. Firmenname und E-Mail-Adresse prüfen.
 4. Eine Testkündigung an die eigene Adresse schicken. Kommt keine Mail an, fehlt meist ein SMTP-Plugin.

@@ -8,22 +8,22 @@ Stable tag: 1.0.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
-Kündigungsbutton nach § 312k BGB: Footer-Link, barrierefreies Formular, Speicherung und Bestätigung per E-Mail. Ohne WooCommerce nutzbar.
+Cancellation button for German law (§ 312k BGB): footer link, accessible form, stored record and e-mail confirmation. Works without WooCommerce.
 
 == Description ==
 
-**Deutsch:** Wer Verbrauchern auf seiner Website kostenpflichtige Laufzeitverträge anbietet, etwa Abos, Mitgliedschaften oder Kurse mit Verlängerung, braucht in der Regel einen Kündigungsbutton (§ 312k BGB). Dieses Plugin hilft bei der technischen Umsetzung:
+German law (§ 312k BGB) generally requires websites on which consumers can sign up for paid ongoing contracts, such as subscriptions, memberships or courses that renew, to provide a cancellation button ("Kündigungsbutton"). This plugin helps with the technical side:
 
-* Link „Verträge hier kündigen“ am Ende jeder Seite, abschaltbar, dazu der Shortcode `[bfsg_kuendigung_link]` für Menüs und eigene Footer
-* Kündigungsseite ohne Anmeldung mit den Angaben aus § 312k Abs. 2 BGB und der Schaltfläche „jetzt kündigen“ (Shortcode `[bfsg_kuendigung]`)
-* Kündigung wird zuerst gespeichert, dann verschickt: Fällt der Mailversand aus, bleibt sie im Backend unter „Kündigungen“ erhalten
-* Bestätigung an den Kunden mit Inhalt, Datum, Uhrzeit und gewünschtem Vertragsende, Meldung an Sie
-* Erklärung zum Speichern als Textdatei
-* Barrierefrei gebaut: beschriftete Felder, Fehlerliste mit Sprunglinks, Bedienung per Tastatur, funktioniert ohne JavaScript
+* Link "Verträge hier kündigen" (cancel contracts here) at the end of every page. It can be switched off, and the shortcode `[bfsg_kuendigung_link]` places the link in menus and custom footers.
+* Cancellation page without login, with the details listed in § 312k (2) BGB and the button "jetzt kündigen" (cancel now). Shortcode: `[bfsg_kuendigung]`.
+* Each cancellation is stored first and e-mailed second. If sending mail fails, it is still available in the dashboard under "Kündigungen" (cancellations).
+* Confirmation to the customer with content, date, time and requested end of contract, and a notification to you.
+* The customer can save the declaration as a text file.
+* Built for accessibility: labelled fields, error list with jump links, keyboard operation, works without JavaScript.
 
-Das Plugin beendet keine Verträge und stoppt keine Zahlungen. Die Kündigung bearbeiten Sie selbst in Ihrem Abo- oder Mitgliedersystem.
+The plugin works alongside any membership, subscription or booking setup and does not need WooCommerce. It does not end contracts or stop payments. You process the cancellation yourself in your subscription or membership system.
 
-**English:** German law (§ 312k BGB) requires websites that offer paid ongoing contracts to consumers to provide a cancellation button. This plugin adds the footer link, a page with an accessible form that works without login or JavaScript, a stored record in the dashboard and e-mail confirmations to the customer and to you. It works with any membership, subscription or booking setup and does not need WooCommerce. It does not end contracts or stop payments by itself. Form and settings are in German because the law prescribes German button labels.
+**Language:** The form, the e-mails and the settings screen are in German, because the plugin is aimed at websites that fall under German law and the law prescribes the German button labels.
 
 **Privacy:** The plugin sends nothing to our servers or to other services, sets no cookies and loads no external files. Cancellations are stored in your own WordPress database. To limit abuse, a hash of the IP address is stored for one hour after the last submission. The plugin supports the WordPress personal data export and suggests a text for your privacy policy.
 
@@ -31,38 +31,44 @@ This is a technical aid, not legal advice. It cannot guarantee that your website
 
 == Installation ==
 
-1. Plugin installieren und aktivieren.
-2. „Kündigungen → Einstellungen“ öffnen und „Kündigungsseite anlegen und verlinken“ wählen.
-3. Name des Unternehmens und E-Mail-Adresse prüfen.
-4. Eine Testkündigung an die eigene Adresse schicken und prüfen, ob beide Mails ankommen.
+1. Install and activate the plugin.
+2. Open "Kündigungen → Einstellungen" (cancellations → settings) and choose "Kündigungsseite anlegen und verlinken" (create and link the cancellation page).
+3. Check the company name and the e-mail address.
+4. Send a test cancellation to your own address and check that both e-mails arrive.
 
 == Frequently Asked Questions ==
 
-= Wer braucht einen Kündigungsbutton? =
+= Who needs a cancellation button? =
 
-Unternehmen, über deren Website Verbraucher kostenpflichtige Dauerschuldverhältnisse abschließen können. Ausgenommen sind unter anderem Webseiten zu Finanzdienstleistungen und Verträge, für die das Gesetz eine strengere Form als die Textform verlangt. Im Zweifel hilft eine Rechtsberatung.
+Businesses on whose website consumers can conclude paid contracts for ongoing services. Exceptions include websites for financial services and contracts for which the law requires a stricter form than text form. If in doubt, ask a lawyer.
 
-= Ist das dasselbe wie der Widerrufsbutton? =
+= Is this the same as the withdrawal button (Widerrufsbutton)? =
 
-Nein. Der Widerrufsbutton (§ 356a BGB) gilt für den Widerruf innerhalb der Widerrufsfrist, der Kündigungsbutton (§ 312k BGB) beendet laufende Verträge. Wer Abos im Fernabsatz verkauft, braucht oft beide.
+No. The withdrawal button (§ 356a BGB) is for withdrawing from a contract within the withdrawal period. The cancellation button (§ 312k BGB) is for ending ongoing contracts. Businesses that sell subscriptions online often need both.
 
-= Darf ich auf der Kündigungsseite ein Bleibe-Angebot zeigen? =
+= Can I show an offer to stay on the cancellation page? =
 
-Der Bundesgerichtshof hat das mit Urteil vom 16.07.2026 (I ZR 200/25) untersagt. Das Plugin zeigt deshalb nur die gesetzlichen Angaben.
+The German Federal Court of Justice prohibited this in its judgment of 16 July 2026 (I ZR 200/25). The plugin therefore only shows the details required by law.
 
-= Es kommen keine Mails an. Was nun? =
+= No e-mails arrive. What can I do? =
 
-Die Kündigungen stehen trotzdem unter „Kündigungen“. Das Plugin nutzt den Mailversand von WordPress. Viele Hoster brauchen dafür ein SMTP-Plugin.
+The cancellations are still listed under "Kündigungen". The plugin uses the WordPress mail function. Many hosts need an SMTP plugin for this.
 
-= Funktioniert das mit Caching? =
+= Does it work with caching? =
 
-Ja. Liefert der Cache eine veraltete Fassung aus, bleiben die Angaben beim Absenden erhalten und der Kunde wird gebeten, noch einmal auf „jetzt kündigen“ zu klicken. Um diesen Zwischenschritt zu vermeiden, nehmen Sie die Kündigungsseite vom Cache aus.
+Yes. If the cache serves an outdated copy of the page, the entries are kept on submission and the customer is asked to click "jetzt kündigen" once more. To avoid this extra step, exclude the cancellation page from the cache.
 
-= Was passiert beim Löschen des Plugins? =
+= What happens when I delete the plugin? =
 
-Die Einstellungen werden entfernt. Eingegangene Kündigungen bleiben als Nachweis in der Datenbank. Löschen Sie sie vorher unter „Kündigungen“, wenn Sie sie nicht mehr brauchen.
+The settings are removed. Cancellations you have received stay in the database as evidence. If you no longer need them, delete them under "Kündigungen" first.
+
+== Screenshots ==
+
+1. Cancellation page with the details listed in § 312k (2) BGB
+2. Received cancellations in the dashboard
+3. Settings: company, notification address, cancellation page and footer link
 
 == Changelog ==
 
 = 1.0.0 =
-* Erste Version.
+* First version.
